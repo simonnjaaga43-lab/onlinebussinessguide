@@ -274,7 +274,53 @@
       font-size: 12px;
       font-weight: 700;
     }
+/* Creator Introduction */
 
+.creator {
+  background: white;
+}
+
+.creator-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.creator-copy {
+  flex: 2 1 400px;
+}
+
+.creator-copy h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+.creator-copy p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.creator-note {
+  flex: 1 1 250px;
+  background: var(--cream);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.creator-note h3 {
+  color: var(--dark);
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+
+.creator-note p {
+  color: var(--muted);
+  font-size: 14px;
+}
     /* Mission */
 
     .mission {
