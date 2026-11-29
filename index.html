@@ -321,6 +321,52 @@
   color: var(--muted);
   font-size: 14px;
 }
+    /* Services */
+
+.services {
+  background: var(--cream);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 30px;
+  transition: 0.2s;
+}
+
+.service-card:hover {
+  border-color: var(--green);
+  transform: translateY(-4px);
+}
+
+.service-card h3 {
+  color: var(--dark);
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.service-label {
+  display: inline-block;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
     /* Mission */
 
     .mission {
