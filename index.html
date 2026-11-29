@@ -321,6 +321,76 @@
   color: var(--muted);
   font-size: 14px;
 }
+    /* Portfolio */
+
+.portfolio {
+  background: white;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.portfolio-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  transition: 0.2s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+
+.portfolio-preview {
+  min-height: 180px;
+  background: var(--cream);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.portfolio-preview span {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.portfolio-preview strong {
+  color: var(--dark);
+  font-size: 25px;
+  line-height: 1.2;
+  margin-top: 12px;
+}
+
+.portfolio-info {
+  padding: 26px;
+}
+
+.portfolio-info h3 {
+  color: var(--dark);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.portfolio-info p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.portfolio-link {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 800;
+}
     /* Services */
 
 .services {
